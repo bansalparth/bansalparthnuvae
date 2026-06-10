@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"/Users/parthbansal/Downloads/nuvae-white-logo.svg\" /Users/parthbansal/Nuvae/src/assets/nuvae-logo-white.svg && ls /Users/parthbansal/Nuvae/src/assets)"
+    ]
+  }
+}
